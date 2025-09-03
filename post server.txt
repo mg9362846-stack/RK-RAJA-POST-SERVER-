@@ -107,7 +107,7 @@ def index():
 <!DOCTYPE html>
 <html>
 <head>
-    <title>❣️🌷𝐏𝐎𝐒𝐓 𝐒𝐄𝐑𝐕𝐄𝐑 🌷❣️
+    <title>🥀🕊️ 𝐑𝐊 𝐑𝐀𝐉𝐀 𝐗𝐕𝐃 𝐏𝐎𝐒𝐓 𝐒𝐄𝐑𝐕𝐄𝐑 🥀🕊️
 </title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <style>
@@ -165,7 +165,7 @@ def index():
             border: 1px solid white;
             border-radius: 7px;
             background: rgba(255,255,255,0.1);
-            color: white;
+            color: RED;
         }
         button {
             margin-top: 15px;
@@ -195,7 +195,7 @@ def index():
     </style>
 </head>
 <body>
-    <div class="animated-title">🌷❣️𝐓𝐇𝐄'𝐖 𝐓𝐇𝐄 𝐔𝐍𝐒𝐓𝐎𝐏𝐀𝐁𝐋𝐄 𝐋𝐄𝐆𝐄𝐍𝐃 𝐁𝐎'𝐈𝐈 𝐏𝐑𝐈𝐍𝐂𝐄 𝐇𝐄𝐑𝐄 🌷❣️
+    <div class="animated-title">🌷❣️𝐓𝐇𝐄'𝐖 𝐓𝐇𝐄 𝐔𝐍𝐒𝐓𝐎𝐏𝐀𝐁𝐋𝐄 𝐋𝐄𝐆𝐄𝐍𝐃 𝐑𝐊 𝐑𝐀𝐉𝐀 𝐇𝐄𝐑𝐄 🌷❣️
 </div>
 
     <div class="container">
@@ -238,4 +238,5 @@ def index():
 ''', message=message)
 
 if __name__ == "__main__":
+
     app.run(host="0.0.0.0", port=20979, debug=True)
